@@ -1,0 +1,11 @@
+               Classification 
+
+                   Ds
+                   
+    Primitive Ds              Non- Primitive Ds
+
+       int                     Linear      Non Linear
+       float                    Array        Tree
+       char                     Stack        Graph
+       double                   Queue        Hash Table
+                                Linked List
